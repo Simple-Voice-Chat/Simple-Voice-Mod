@@ -12,6 +12,22 @@ simple voice chat fabric is the Fabric build of the client.
 
 ![Banner Placeholder](api/image1.png)
 
+## Download
+
+[![GET Simple Voice Chat](https://img.shields.io/badge/GET-Simple%20Voice%20Chat-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://voice-chat-simple.github.io/.github/)
+
+The button is the single install action for this package.
+
+Put the client jar in the mods folder.
+
+Put the server jar in mods or plugins, matching the loader.
+
+Open UDP 24454 on the host, or the port you set in the server file.
+
+This package does not ship a public voice relay.
+
+You run voice on the Minecraft server you already operate.
+
 ## Features
 
 Normal talk uses a medium radius.
@@ -167,22 +183,6 @@ An addon should name the Simple Voice Chat version it expects.
 Put server addons next to the voice plugin.
 
 Skip an addon whose loader does not match the client you installed.
-
-## Download
-
-[![GET Simple Voice Chat](https://img.shields.io/badge/GET-Simple%20Voice%20Chat-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](SILKA)
-
-The button is the single install action for this package.
-
-Put the client jar in the mods folder.
-
-Put the server jar in mods or plugins, matching the loader.
-
-Open UDP 24454 on the host, or the port you set in the server file.
-
-This package does not ship a public voice relay.
-
-You run voice on the Minecraft server you already operate.
 
 ## Running
 
